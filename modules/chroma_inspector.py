@@ -1,5 +1,5 @@
 import streamlit as st
-from langchain.vectorstores import Chroma
+from langchain_community.vectorstores import Chroma
 
 def inspect_chroma(vectorstore):
     st.sidebar.markdown("🧪 **ChromaDB Inspector**")
